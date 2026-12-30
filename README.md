@@ -1,5 +1,7 @@
 # lxc-portfwd
 
+**English** · [Français](README.fr.md)
+
 A small Bash tool to forward ports from a host's **single public IP** to containers (LXC, VMs) living on a **private NAT bridge**: the classic Proxmox-on-one-IP setup.
 
 ```console
